@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=220&section=header&text=0ZK4RS&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aprendiendo%20%7C%20Practicando%20%7C%20Construyendo&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=220&section=header&text=Oscar&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aprendiendo%20%7C%20Practicando%20%7C%20Construyendo&descAlignY=58&descSize=18" width="100%"/>
 
 <div align="center">
 
@@ -17,7 +17,7 @@
 ║                    PERFIL DEL SISTEMA                 ║
 ╠══════════════════════════════════════════════════════╣
 ║                                                      ║
-║  Usuario      : 0ZK4RS                               ║
+║  Usuario      : OSCAR                                ║
 ║  Estado       : APRENDIENDO                          ║
 ║  Nivel        : PRINCIPIANTE                         ║
 ║  Experiencia  : DESDE CERO                           ║
